@@ -3,15 +3,14 @@
 
 # 배송지 테이블   p_address_book
 
-| 필드명       | 타입             | 설명     |
-|-----------|----------------|--------|
-| id        | Long           | 배송지 번호|
-| name      | VARCHAR(20)    | 배송지명 |
+| 필드명       | 타입             | 설명     | 비고 |
+|-----------|----------------|--------|--------|
+| id        | Long           | 배송지 번호| Pk    |
+| name      | VARCHAR(20)    | 배송지명 |         
 | address   | VARCHAR(100)   | 배송주소|
 | region_id | Long           | 지역_id|
 | user_id   | Long           | 사용자_id|
 | createdAt | LocalDateTime  | 생성 일시  |
-created_by  | VARCHAR(100)   | 레코드 생성자 |
 | updatedAt | LocalDateTime | 수정 일시  |
 deleted_at  | TIMESTAMP  | 레코드 삭제 시간 |
 | deleted_by | VARCHAR(100) |레코드 삭제자|
