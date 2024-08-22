@@ -1,9 +1,14 @@
-| 필드명       | 타입            | 설명     |
-|-----------|---------------|--------|
-| id        | Long          | 회원 번호  |
-| username  | VARCHAR(20)   | 회원 이름  |
-| password  | VARCHAR(255)  | 비밀번호   |
-| createdBy | Long          | 생성자 ID |
-| createdAt | LocalDateTime | 생성 일시  |
-| updatedBy | Long          | 수정자 ID |
-| updatedAt | LocalDateTime | 수정 일시  |
+### **주문 상품, p_order_item**
+
+| 필드명           | 타입            | 설명             |
+|---------------|---------------|----------------|
+| id            | VARCHAR(40)   | 주문 상품 ID, [PK] |
+| order_id      | VARCHAR(40)   | 주문 ID, [FK]    |
+| product_id    | VARCHAR(40)   | 상품 ID, [FK]    |
+| product_name  | VARCHAR(100)  | 상품명            |
+| product_price | decimal(10,0) | 상품 가격          |
+| quantity      | int           | 주문 수량          |
+| createdBy     | Long          | 생성자 ID         |
+| createdAt     | LocalDateTime | 생성 일시          |
+| updatedBy     | Long          | 수정자 ID         |
+| updatedAt     | LocalDateTime | 수정 일시          |
