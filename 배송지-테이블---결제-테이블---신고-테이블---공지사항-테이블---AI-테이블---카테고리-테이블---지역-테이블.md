@@ -16,18 +16,17 @@ deleted_at  | TIMESTAMP  | 레코드 삭제 시간 |
 | deleted_by | VARCHAR(100) |레코드 삭제자|
 
 # 결제 테이블  p_payment
-| 필드명      | 타입   | 설명     |
-|----------|------|--------|
-| id       | Long | 결제_id|
+| 필드명      | 타입   | 설명     |비고 |
+|----------|------|--------|-------|
+| id       | Long | 결제_id|   pk
 | payprice | Long | 결제금액| 
 | order_id  | Long | 주문_id| 
-deleted_at  | TIMESTAMP  | 레코드 삭제 시간 |
-| deleted_by | VARCHAR(100) |레코드 삭제자|
+
 
 # 신고 테이블     p_complain
-| 필드명     | 타입           | 설명          |
-|---------|--------------|-------------|
-| id      | Long         | 신고_id       |
+| 필드명      | 타입   | 설명     |비고         |
+|----------|------|------------|----------|
+| id      | Long         | 신고_id       |pk |
 | user_id | Long         | 신고자(사용자_id) | 
 | content | VARCHAR(255) | 신고 내용       |
 | shop_id | Long         | 가게_id       |
