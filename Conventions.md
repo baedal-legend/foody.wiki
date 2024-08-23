@@ -55,7 +55,7 @@ EX) feature/#1-sign-up-api
 #### Domain package의 하위 depth package
 - adapter: Controller
   - model : 요청/응답 객체
-- application: 비지니스 로직 처리 부
+- application: 비지니스 로직 처리 부(facade, use-case, service)
 - entity: 데이터 포장 객체 (JPA Entity)
 - excpetion : 도메인이 발생시키는 예외 처리를 위한 비지니즈 Exception 클래스
 - persistence : 데이터 접근 계층
