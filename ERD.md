@@ -26,7 +26,7 @@ erDiagram
         VARCHAR name
         VARCHAR phone_number
         VARCHAR description
-        ENUM status
+        VARCHAR status
         VARCHAR address
         DATETIME created_at
         BIGINT created_by
