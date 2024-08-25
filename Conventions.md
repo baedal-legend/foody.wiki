@@ -40,7 +40,7 @@
 
 ### Feature Branch
 💡 {task-type}/{#task number}-{task-content}
-EX) feat/#1-user-sign-up-api
+> EX) feat/#1-user-sign-up-api
 
 ---
 ## Package Structure
