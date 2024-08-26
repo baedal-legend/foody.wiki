@@ -1,5 +1,3 @@
-# Commit Convention
-
 | type name | description                   |
 | --------- | ----------------------------- |
 | feat      | 새로운 기능에 관한 커밋                 |
