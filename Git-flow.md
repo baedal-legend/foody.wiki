@@ -1,4 +1,3 @@
-# Git flow
 ![323867165-f26e870e-f8e3-467b-9c22-6ded05c413fa](https://github.com/project-porko/porko-service/assets/14158670/236e9321-3e9d-43f1-be0f-13008ae70b8b)
 
 ## Main Branch
