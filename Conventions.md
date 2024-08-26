@@ -1,5 +1,4 @@
-## Commit Convention
-
+# Commit Convention
 
 | type name | description                   |
 | --------- | ----------------------------- |
@@ -20,16 +19,18 @@
 
 - [Project Issue Tasks](https://github.com/baedal-legend/foody/labels?sort=count-desc)
 - [참조 : AngularJS Git Commit Message Conventions](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)
+
 ---
-## Git flow
+
+# Git flow
 ![323867165-f26e870e-f8e3-467b-9c22-6ded05c413fa](https://github.com/project-porko/porko-service/assets/14158670/236e9321-3e9d-43f1-be0f-13008ae70b8b)
 
-### Main Branch
+## Main Branch
 - master : 운영환경에 배포되는 제품으로 출시될 수 있는 브랜치
 - develop : 다음 출시 버전을 개발하는 브랜치
   - project init 당시 master를 기준으로 분기되며, feautre, release가 분기되고 병합되는 브랜치
 
-### Sub Branch
+## Sub Branch
 - feature : 추가 기능을 개발하는 브랜치
   - 기능이 완료되면 develop에 병합
 - release : 기능 개발이 완료되어 다음 출시 버전을 준비하는 브랜치
@@ -38,23 +39,24 @@
 - hotfix : 출시 버전에서 발생한 버그를 수정 하는 브랜치
   - master에서 분기 되고 master/develop에 병합되는 브랜치
 
-### Feature Branch
+## Feature Branch
 💡 {task-type}/{#task number}-{task-content}
 > EX) feat/#1-user-sign-up-api
 
 ---
-## Package Structure
+
+# Package Structure
 > 프로젝트를 운영 하다보면 소스코드 분류 역할을 담당하는 package가 중복되거나 작업자 변경 등의 단순한 이유로 분리 되어 package명 자체가 가지는 의미가 퇴색되는 경우가 종종 있다. 사전에 인식한 이러한 문제를 방지하고 명확한 기준과 가독성, 코드 응집력을 가진 도메인 중심의 package 구조를 설계한다.
 
-### First Depth Layer
+## First Depth Layer
 - domain : 서비스 도메인 관련 비지니스 로직을 다루는 중심 모듈 계층
 - global : 전체 프로젝트에서 참조 가능한 모듈 계층
     - 공통 성격을 지닌 코드 혹은 설정 부
 - infra : 외부 Infrastructure와 연동을 담당하는 모듈 계층
     - email, aws, sms 발송 등 외부 시스템과 연동을 담당 부
 
-### Second Depth Layer
-#### Domain package의 하위 depth package
+## Second Depth Layer
+### Domain package의 하위 depth package
 - controller
   - model : 요청/응답 객체
 - service: 비지니스 로직 처리 부(facade, use-case, service)
@@ -62,7 +64,7 @@
 - excption : 도메인이 발생시키는 예외 처리를 위한 비지니즈 Exception 클래스
 - repo : 데이터 접근 계층(jpa-repository)
 
-#### Global package의 하위 depth package
+### Global package의 하위 depth package
 - common : 전체 프로젝트에서 공통으로 사용될 수 있는 객체
   - e.g. 페이징 처리를 위한 Request, 공통 응답을 위한 Response
 - config : Application 구동에 필요한 설정
@@ -71,7 +73,7 @@
 
 ---
 
-## Google Java code Convention to Intellij
+# Google Java code Convention to Intellij
 ![image](https://github.com/user-attachments/assets/b65a3870-ca77-45be-9fff-d0c08e983c3c)
 
 ![image](https://github.com/user-attachments/assets/278b3e90-7e38-4ba7-9a98-2e74ac0a7790)
