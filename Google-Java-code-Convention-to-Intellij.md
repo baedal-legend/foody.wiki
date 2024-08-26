@@ -1,7 +1,7 @@
-![image](https://github.com/user-attachments/assets/b65a3870-ca77-45be-9fff-d0c08e983c3c)
+![image](https://github.com/user-attachments/assets/04b2d74b-4db2-4ad9-bb85-ffe4ebe7320f)
 - Settings -> Code Style -> Java 
 
-![image](https://github.com/user-attachments/assets/278b3e90-7e38-4ba7-9a98-2e74ac0a7790)
+![image](https://github.com/user-attachments/assets/6f285476-4792-44c9-909b-f2f3b23e5acd)
 - foody project -> conventions -> `intellij-java-google-style.xml`
 
 ![image](https://github.com/user-attachments/assets/826822f7-bb2f-4ebb-99da-4eac1c679ccb)
