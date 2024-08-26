@@ -71,18 +71,14 @@
 
 ---
 
-## Naver Java code Convention to Intellij
-![image](https://github.com/user-attachments/assets/6a0f20d6-a849-4ac8-a8c1-a8aeb6c3ab7e)
-![image](https://github.com/user-attachments/assets/3299f265-0a4b-4547-950a-521da2f82c88)
-![image](https://github.com/user-attachments/assets/bdbc158f-b09c-45f8-8f69-93f43e7ce565)
-![image](https://github.com/user-attachments/assets/d520a592-9a3d-4c44-9898-cd9fe2a97f73)
-![image](https://github.com/user-attachments/assets/9e3e8d2b-a96a-4caf-a48c-c4cd5a456c04)
-![image](https://github.com/user-attachments/assets/c4340113-6b94-4c2c-b550-bb0b32f69507)
-![image](https://github.com/user-attachments/assets/44c46936-071a-4a14-8373-9b8244960c2c)
-![image](https://github.com/user-attachments/assets/f1565186-2d5d-425b-be76-b8ed5fcb2eab)
-![image](https://github.com/user-attachments/assets/7b595500-11a5-4328-bc8b-4b46b0eff4f9)
-![image](https://github.com/user-attachments/assets/05ec97c9-d2e4-4604-b450-13f50fb30fcc)
+## Google Java code Convention to Intellij
+![image](https://github.com/user-attachments/assets/b65a3870-ca77-45be-9fff-d0c08e983c3c)
 
+![image](https://github.com/user-attachments/assets/278b3e90-7e38-4ba7-9a98-2e74ac0a7790)
+
+![image](https://github.com/user-attachments/assets/826822f7-bb2f-4ebb-99da-4eac1c679ccb)
+
+![image](https://github.com/user-attachments/assets/d0472854-4d1f-4257-bcc6-08c064289aac)
 
 
 
