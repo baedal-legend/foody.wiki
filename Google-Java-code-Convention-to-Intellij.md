@@ -1,3 +1,7 @@
+# 개요
+코드 변경 시 Project에 적용한 code convention 설정을 기준으로 자동으로 fomatting 될 수 있도록, Intellij 설정을 추가 합니다.
+
+## Intellij Code Convention 적용을 위한 설정 추가
 ![image](https://github.com/user-attachments/assets/04b2d74b-4db2-4ad9-bb85-ffe4ebe7320f)
 - Settings -> Code Style -> Java 
 
