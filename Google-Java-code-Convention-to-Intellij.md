@@ -15,3 +15,6 @@
 - Settings -> Actions on Save
   - [x] Reformat code
   - [x] Optimize imports
+
+![image](https://github.com/user-attachments/assets/8620100c-f12c-4249-98bd-b19fbd22796e)
+- Settings -> general -> end
