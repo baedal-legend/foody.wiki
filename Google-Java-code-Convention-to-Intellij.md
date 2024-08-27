@@ -20,5 +20,7 @@
   - [x] Reformat code
   - [x] Optimize imports
 
-![image](https://github.com/user-attachments/assets/8620100c-f12c-4249-98bd-b19fbd22796e)
-- Settings -> general -> Ensure evenry saved file ends with a line break
+![image](https://github.com/user-attachments/assets/1aab4276-ceac-4a61-a805-097747f79aff)
+- Settings -> general
+  - [x] Remove trailing blank lines at the end of saved files
+  - [x] Ensure evenry saved file ends with a line break
